@@ -1,2 +1,3 @@
 Hello world!
 LIne 2
+feature 1 line
